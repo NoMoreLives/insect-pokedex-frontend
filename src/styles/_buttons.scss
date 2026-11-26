@@ -1,0 +1,39 @@
+.btn {
+    color: #fff;
+    padding: 10px 20px 10px 20px;
+    font-size: 16px;
+    border: 0;
+    margin:5px;
+    box-shadow: 0px 5px black, 0px -5px black, 5px 0px black, -5px 0px black, 0px 10px #00000038, 5px 5px #00000038, -5px 5px #00000038, inset 0px 5px #ffffff36 ;
+    cursor: pointer;
+}
+.btn:hover {
+    transform: translateY(-2px);
+}
+.btn:active {
+    transform: translateY(3px);
+    box-shadow: 0px 5px black, 0px -5px black, 5px 0px black, -5px 0px black,inset 0px 5px #00000038;
+}
+
+
+.btn-sm{
+    padding: 6px 16px 6px 16px;
+    font-size: 12px;
+}
+.btn-lg{
+    padding: 14px 22px 14px 22px;
+    font-size: 22px;
+}
+
+.btn-primary{
+    background-color: #009688;
+}
+.btn-secondary{
+    background-color: #38667f;
+}
+.btn-success{
+    background-color: #6abc3a;
+}
+.btn-danger{
+    background-color: #d83434;
+}

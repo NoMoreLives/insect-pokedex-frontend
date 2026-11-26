@@ -1,0 +1,10 @@
+// The pokedex is designed on a 500px wide canvas. Every dimension that has to stay
+// in proportion (shell, rings, holes, screen) is written as u(<px at 500 wide>), which
+// resolves to a multiple of --u. --u is set on the pokedex root (Pokedex.vue) and is 1px
+// on anything 500px or wider, shrinking proportionally on narrower screens (phones).
+@function u($n) {
+    @return calc(#{$n} * var(--u));
+}
+
+// Design size of one shell (the top and the bottom are identical), at 500px wide.
+$shell-height: 200;
